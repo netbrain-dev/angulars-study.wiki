@@ -11,7 +11,7 @@ https://www.angular.cn/docs/ts/latest/cli-quickstart.html
 
 * [创建一个可复用的服务来调用英雄的数据](https://www.angular.cn/docs/ts/latest/tutorial/toh-pt4.html)
 
-[路由](https://www.angular.cn/docs/ts/latest/tutorial/toh-pt5.html)
+* [路由](https://www.angular.cn/docs/ts/latest/tutorial/toh-pt5.html)
 
 
 
